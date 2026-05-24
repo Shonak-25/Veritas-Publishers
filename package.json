@@ -1,0 +1,27 @@
+{
+  "name": "veritas-publishers-portal",
+  "version": "1.0.0",
+  "description": "Consolidated Web Portal for Veritas Publishers and the International Journal of Therapeutic Science",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "veritas",
+    "publishers",
+    "journal",
+    "therapeutic",
+    "science",
+    "academic",
+    "scholarly"
+  ],
+  "author": "Veritas Publishers",
+  "license": "ISC",
+  "dependencies": {
+    "compression": "^1.7.4",
+    "express": "^4.19.2",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0"
+  }
+}
